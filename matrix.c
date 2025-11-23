@@ -162,3 +162,29 @@ t_matrix adjacencyListToMatrix(const t_adj_list *list, int n) {
     }
     return M;
 }
+
+
+t_matrix subMatrix(t_matrix matrix, t_partition part, int compo_index){
+    
+    t_classe classe = part.classes[compo_index];
+    int k = classe.nb_vertices;      
+
+   
+    t_matrix sub = createZeroMatrix(k);
+
+    
+    for (int i = 0; i < k; i++)
+    {
+        int vi = classe.vertices[i]; 
+
+        for (int j = 0; j < k; j++)
+        {
+            int vj = classe.vertices[j];
+
+           
+            sub.data[i][j] = matrix.data[vi][vj];
+        }
+    }
+
+    return sub;
+}
