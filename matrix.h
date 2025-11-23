@@ -45,4 +45,6 @@ t_matrix adjacencyListToMatrix(const t_adj_list *list, int n);
 //Outil: vérifie si A et B sont compatibles pour multiplication
 int areMultipliable(const t_matrix *A, const t_matrix *B);
 
+t_matrix subMatrix(t_matrix matrix, t_partition part, int compo_index);
+
 #endif
