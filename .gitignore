@@ -1,0 +1,6 @@
+cmake-build-*/
+.idea/
+*.exe
+*.o
+graphe_mermaid.txt
+hasse_mermaid.txt
